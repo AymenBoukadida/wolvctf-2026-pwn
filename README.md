@@ -12,6 +12,8 @@
 
 Each folder includes the challenge binary next to its `solver.py`.
 
+Full notes are in `writeups/`.
+
 ## Tools
 
 | Tool | Use |
